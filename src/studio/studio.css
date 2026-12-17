@@ -1,0 +1,485 @@
+body {
+  margin: 0;
+}
+.studio,
+.boot {
+  font:
+    14px/1.45 "Segoe UI",
+    Tahoma,
+    sans-serif;
+  --bg: #fff;
+  --soft: #f3f5f6;
+  --line: #dfe4e8;
+  --ink: #192a31;
+  --dim: #60717a;
+  --mint: #e0f4ed;
+  --green: #106b54;
+  --canvas: #e7ecee;
+  background: var(--bg);
+  color: var(--ink);
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+.night {
+  --bg: #18252b;
+  --soft: #22343b;
+  --ink: #f0f6f6;
+  --line: #38484e;
+  --dim: #afc1c8;
+  --green: #7fe3c2;
+  --mint: #25483f;
+  --canvas: #0f191e;
+  color-scheme: dark;
+}
+.studio * {
+  box-sizing: border-box;
+}
+.studio :is(button, input, select, textarea) {
+  font: inherit;
+  color: inherit;
+  min-width: 0;
+}
+.studio :is(button, summary) {
+  cursor: pointer;
+}
+.studio button,
+.brand,
+.top,
+.row,
+.item,
+.entry summary,
+.switch,
+.heading,
+.controls,
+.saveState {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.studio button {
+  background: none;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  justify-content: center;
+  min-height: 33px;
+  padding: 6px 9px;
+  font-weight: 550;
+}
+.studio button:hover:not(:disabled),
+.studio .on {
+  background: var(--mint);
+  color: var(--green);
+}
+.studio button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.studio svg {
+  width: 17px;
+  height: 17px;
+  flex: none;
+  stroke-width: 1.8;
+}
+.studio .primary {
+  background: #09654f;
+  color: white;
+  padding: 8px 16px;
+}
+.top {
+  min-height: 66px;
+  border-bottom: 1px solid var(--line);
+  padding: 0 22px;
+  gap: 8px;
+}
+.brand {
+  font-size: 20px;
+  letter-spacing: -0.8px;
+  margin-inline-end: 16px;
+}
+.brand span {
+  background: #0d6956;
+  color: #fff;
+  width: 31px;
+  height: 34px;
+  border-radius: 5px 12px 5px 5px;
+  display: grid;
+  place-items: center;
+  font: bold 24px Georgia;
+}
+.studio :is(input:not([type="checkbox"]), textarea, select) {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  padding: 8px;
+  background: var(--bg);
+  outline-color: #188366;
+}
+.studio .top select {
+  width: min(23vw, 270px);
+  font-weight: 600;
+  background: var(--soft);
+  border: 0;
+}
+.saveState {
+  color: var(--green);
+  font-size: 12px;
+  margin-inline-start: 7px;
+}
+.error,
+.studio [role="alert"] {
+  color: #b52c24;
+  background: #fff2ea;
+  padding: 10px;
+}
+.grow {
+  flex: 1;
+  min-width: 0;
+}
+.desk {
+  display: grid;
+  grid-template-columns: 82px clamp(370px, 34vw, 560px) minmax(0, 1fr);
+  flex: 1;
+  min-height: 0;
+}
+.studio nav {
+  border-inline-end: 1px solid var(--line);
+  padding: 16px 7px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.studio nav button {
+  flex-direction: column;
+  font-size: 12px;
+  color: var(--dim);
+  padding: 12px 0;
+}
+.studio nav svg {
+  width: 21px;
+  height: 21px;
+}
+.studio nav .active {
+  background: var(--mint);
+  color: var(--green);
+}
+.studio aside {
+  padding: 20px;
+  overflow: auto;
+  border-inline-end: 1px solid var(--line);
+}
+.heading {
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+.studio aside h2 {
+  font-size: 21px;
+  margin: 0;
+  letter-spacing: -0.4px;
+}
+.studio aside h3 {
+  margin: 22px 0 10px;
+  font-size: 15px;
+}
+.studio aside p {
+  color: var(--dim);
+}
+.studio aside a,
+.studio .plus {
+  color: var(--green);
+}
+.studio .minus {
+  color: #d14f38;
+}
+.diff pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.switch {
+  padding: 3px;
+  background: var(--soft);
+  border-radius: 9px;
+  gap: 1px;
+}
+.switch button {
+  min-height: 27px;
+  font-size: 12px;
+  padding: 4px 8px;
+}
+.switch .selected {
+  background: var(--bg);
+  box-shadow: 0 1px 4px #0002;
+}
+.studio aside .source {
+  height: calc(100% - 58px);
+  font:
+    13px/1.65 Consolas,
+    monospace;
+  resize: none;
+}
+.entry,
+.studio fieldset {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 10px 12px;
+  margin: 0 0 10px;
+  min-width: 0;
+}
+.entry summary {
+  font-weight: 600;
+  list-style: none;
+  gap: 3px;
+  font-size: 13px;
+}
+.entry summary:after {
+  content: "+";
+  color: var(--dim);
+  margin-inline-start: auto;
+}
+.entry[open] summary:after {
+  content: "−";
+}
+.entry summary button {
+  padding: 3px;
+  color: var(--dim);
+  min-height: 26px;
+}
+.entry summary button svg {
+  width: 15px;
+}
+.entry[open] summary {
+  margin-bottom: 12px;
+}
+.grip {
+  cursor: grab;
+  color: var(--dim);
+  display: flex;
+}
+.studio label {
+  display: block;
+  color: var(--dim);
+  font-size: 13px;
+  margin: 10px 0;
+  flex: 1;
+  min-width: 0;
+}
+.studio label :is(input, select) {
+  margin-top: 5px;
+  color: var(--ink);
+}
+.studio input {
+  accent-color: var(--green);
+}
+.studio textarea {
+  resize: vertical;
+  line-height: 1.55;
+}
+.studio .row {
+  margin: 7px 0;
+}
+.studio .row input:nth-child(2) {
+  width: 42%;
+}
+.studio aside .row button,
+.studio .exports button,
+.studio .gallery button,
+.studio .add {
+  border: 1px solid var(--line);
+}
+.studio .add {
+  width: 100%;
+  border-style: dashed;
+  color: var(--green);
+  padding: 12px;
+}
+.item {
+  border-bottom: 1px solid var(--line);
+  padding: 5px 0;
+}
+.item .grow {
+  justify-content: flex-start;
+  overflow-wrap: anywhere;
+}
+.gallery,
+.exports {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+.gallery button {
+  flex-direction: column;
+  font-size: 12px !important;
+}
+.gallery span {
+  background: white;
+  padding: 10px;
+  width: 100%;
+  box-shadow: 0 1px 6px #0002;
+}
+.gallery i {
+  display: block;
+  height: 3px;
+  background: #dfe3e6;
+  margin-top: 5px;
+}
+.gallery i:first-child {
+  background: currentColor;
+}
+.studio .gallery .chosen {
+  border-color: var(--green);
+  background: var(--mint);
+}
+.preview {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  min-width: 0;
+  background: var(--canvas);
+}
+.controls {
+  padding: 10px 18px;
+  gap: 4px;
+}
+.controls span {
+  color: var(--dim);
+  margin-inline-start: 9px;
+  font-size: 12px;
+}
+.canvas {
+  overflow: auto;
+  flex: 1;
+  min-height: 0;
+  padding-bottom: 20px;
+}
+.holder {
+  position: relative;
+  margin: 0 auto 20px;
+  box-shadow: 0 3px 15px #102e3b19;
+  overflow: hidden;
+}
+.sizer {
+  transform-origin: top left;
+  width: 793px;
+}
+.studio.full .desk {
+  display: flex;
+}
+.full .preview {
+  flex: 1;
+}
+.full aside,
+.full nav {
+  display: none;
+}
+.notice {
+  position: fixed;
+  bottom: 25px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 14px 20px;
+  color: white;
+  background: #183a34;
+  border-radius: 9px;
+  max-width: 90vw;
+}
+@media (max-width: 960px) {
+  .saveState.saved,
+  .brand span {
+    display: none;
+  }
+  .desk {
+    grid-template-columns: 70px 350px minmax(0, 1fr);
+  }
+  .top {
+    padding: 0 8px;
+    gap: 2px;
+  }
+  .studio aside {
+    padding: 12px;
+  }
+}
+@media (max-width: 760px) {
+  .studio .top {
+    flex-wrap: wrap;
+    padding: 6px;
+    justify-content: center;
+  }
+  .top .grow,
+  .brand,
+  .top button[title="Share"] {
+    display: none;
+  }
+  .studio .top select {
+    flex: 1;
+  }
+  .top button {
+    padding: 4px;
+  }
+  .desk {
+    grid-template-columns: 100%;
+    grid-template-rows: 48px minmax(0, 1fr) 41%;
+  }
+  .studio nav {
+    flex-direction: row;
+    justify-content: space-around;
+    padding: 3px;
+  }
+  .studio nav button {
+    flex-direction: row;
+    gap: 3px;
+    font-size: 11px;
+  }
+  .studio nav svg {
+    width: 15px;
+  }
+  .controls {
+    padding: 3px 10px;
+  }
+  .studio .heading {
+    margin-bottom: 8px;
+  }
+  .studio .full {
+    height: 100%;
+  }
+  .entry summary {
+    flex-wrap: wrap;
+  }
+}
+@page {
+  size: A4;
+  margin: 0;
+}
+@media print {
+  html,
+  body,
+  #root,
+  .studio,
+  .desk,
+  .preview,
+  .canvas,
+  .holder,
+  .sizer {
+    display: block !important;
+    overflow: visible !important;
+    height: auto !important;
+    width: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: white !important;
+    transform: none !important;
+    box-shadow: none !important;
+  }
+  .studio :is(.top, aside, nav, .controls, .notice, [role="alert"]) {
+    display: none !important;
+  }
+  .holder {
+    break-after: page;
+  }
+  .holder:last-child {
+    break-after: auto;
+  }
+  .sheet {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+}

@@ -1,0 +1,188 @@
+.review {
+  --amber: #985006;
+  --subtle: #fff3df;
+  overflow-wrap: anywhere;
+  padding-bottom: 22px;
+}
+.night .review {
+  --amber: #ffcf8b;
+  --subtle: #493420;
+}
+.studio .review p {
+  font-size: 13px;
+  line-height: 1.5;
+  margin: 4px 0 10px;
+}
+.check-score,
+.job-input,
+.match-line,
+.pass,
+.issue,
+.local {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.check-score {
+  padding: 0 0 16px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 12px;
+  gap: 16px;
+}
+.review .dial {
+  border-radius: 50%;
+  width: 76px;
+  height: 76px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  background: conic-gradient(var(--green) var(--score), var(--line) 0);
+}
+.dial strong {
+  background: var(--bg);
+  border-radius: 50%;
+  height: 64px;
+  width: 64px;
+  display: grid;
+  place-items: center;
+  font-size: 19px;
+  direction: ltr;
+}
+.studio .check-score p {
+  margin-bottom: 0;
+}
+.studio .job-input label {
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 650;
+}
+.review .job-input button {
+  font-size: 12px;
+  color: var(--green);
+}
+.studio .review textarea {
+  margin-bottom: 5px;
+  min-height: 80px;
+}
+.studio .review .local {
+  font-size: 12px;
+  margin-top: 9px;
+}
+.review .local svg,
+.pass svg {
+  color: var(--green);
+}
+.matches {
+  padding: 14px 0 8px;
+  border-bottom: 1px solid var(--line);
+}
+.match-line strong {
+  font-size: 26px;
+  color: var(--green);
+  font-variant-numeric: tabular-nums;
+}
+.meter {
+  background: var(--line);
+  height: 6px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.meter div {
+  background: var(--green);
+  height: 100%;
+}
+.pills {
+  margin: 12px 0;
+  font-size: 13px;
+}
+.pills > div {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+  margin-top: 6px;
+}
+.studio .pills button {
+  color: var(--green);
+  background: var(--mint);
+  border-radius: 5px;
+  font-size: 12px;
+  min-height: 26px;
+  padding: 3px 7px;
+}
+.studio .missing button {
+  color: var(--amber);
+  background: var(--subtle);
+}
+.pills button svg {
+  width: 12px;
+  height: 12px;
+}
+.studio .ignored button {
+  background: var(--soft);
+  color: var(--dim);
+}
+.review .issue {
+  align-items: flex-start;
+  margin: 12px 0;
+}
+.issue svg {
+  margin-top: 2px;
+  color: var(--amber);
+}
+.issue blockquote {
+  font-size: 13px;
+  margin: 5px 0;
+  background: var(--soft);
+  padding: 7px 10px;
+  border-inline-start: 2px solid var(--amber);
+}
+.review details,
+.pdf-check {
+  border-top: 1px solid var(--line);
+  padding: 12px 0;
+}
+.review summary {
+  font-weight: 600;
+}
+.review pre {
+  font-size: 13px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  max-height: 270px;
+  overflow: auto;
+}
+.pass,
+.evidence {
+  padding: 5px 0;
+  font-size: 13px;
+}
+.evidence small {
+  display: block;
+  color: var(--green);
+  font-size: 12px;
+  margin-top: 3px;
+}
+.studio .review .pdf-check button {
+  border-color: var(--line);
+  width: 100%;
+}
+.review .primary {
+  width: 100%;
+}
+@media (max-width: 760px) {
+  .studio .desk nav {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 0;
+  }
+  .studio .desk nav button {
+    flex-direction: column;
+    gap: 1px;
+    padding: 1px 0;
+    line-height: 1.1;
+  }
+  .studio .desk nav svg {
+    height: 17px;
+    width: 17px;
+  }
+}

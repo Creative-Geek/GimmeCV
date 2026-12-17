@@ -82,7 +82,7 @@ export default function Toolbar({
     return () => window.removeEventListener("gimmecv:saved", handler);
   }, [addToast]);
 
-  const validateCssValue = (v) => /^\d+(\.\d+)?(px|em|rem|%|pt)?$/.test(v);
+  const validateCssValue = (v) => /^\d+(\.\d+)?(px|em|rem|%|pt|mm|cm|in)?$/.test(v);
 
   const handleOptionChange = (key, value) =>
     onOptionsChange({ ...options, [key]: value });

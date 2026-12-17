@@ -1,71 +1,122 @@
 export const DEFAULT_CV = `---
-name: Your Name
+name: Mohamed Abdelwahab Elazab
 header:
   - text: |
-      <span style="font-style: italic; font-weight: normal; display: block; margin-top: -7.5px; margin-bottom:5px;">
-      Your Title or Tagline
+      <style>
+      #resume-preview:has(.cv-projects) li { margin-bottom: 7px; line-height: 1.38; text-align: left; }
+      #resume-preview:has(.cv-projects) p { line-height: 1.38; text-align: left; }
+      #resume-preview:has(.cv-projects) .project-header { margin: 12px 0 4px; }
+      #resume-preview:has(.cv-projects) h2 { margin-top: 16px; margin-bottom: 7px; }
+      @media print { #resume-preview:has(.cv-projects) .resume-header-item:not(:nth-child(2)) { font-size: 13px; } #resume-preview:has(.cv-projects) [data-part="page"] { font-family: Arial, sans-serif; font-size: 15px !important; padding-top: 22px; } #resume-preview h2:has(.cv-projects) { break-before: page; margin-top: 0; } }
+      </style>
+
+
+
+      <span style="font-size: 1.35em; font-weight: 600; display: block; margin-top: -4px; margin-bottom: 6px;">
+      Full-Stack Software Engineer
       </span>
-  - text: <span class="iconify" data-icon="tabler:mail"></span> your.email@example.com
-    link: mailto:your.email@example.com
-  - text: <span class="iconify" data-icon="tabler:phone"></span> +1234567890
-  - text: <span class="iconify" data-icon="tabler:map-pin"></span> City, Country
-  - text: <span class="iconify" data-icon="tabler:world"></span> yourwebsite.com
-    link: https://yourwebsite.com
-  - text: <span class="iconify" data-icon="tabler:brand-github"></span> github.com/yourusername
-    link: https://github.com/yourusername
-  - text: <span class="iconify" data-icon="tabler:brand-linkedin"></span> linkedin.com/in/yourprofile
-    link: https://linkedin.com/in/yourprofile
-  - text: <span class="iconify" data-icon="tabler:shield-check"></span> Relevant Status (e.g., Military Service)
+  - text: <span class="iconify" data-icon="tabler:mail"></span> mohamedabdelwahabelazab@gmail.com
+    link: mailto:mohamedabdelwahabelazab@gmail.com
+  - text: <span class="iconify" data-icon="tabler:phone"></span> +20 106 442 5532
+  - text: <span class="iconify" data-icon="tabler:map-pin"></span> Obour, Cairo, Egypt
+  - text: <span class="iconify" data-icon="tabler:world"></span> Portfolio
+    link: https://mohamed-elazab-portfolio.vercel.app
+  - text: <span class="iconify" data-icon="tabler:brand-github"></span> GitHub
+    link: https://github.com/MohamedAbdElwahabOka
+  - text: <span class="iconify" data-icon="tabler:brand-linkedin"></span> LinkedIn
+    link: https://linkedin.com/in/mohammed-oka
 ---
 
-## Profile
+## Professional Summary
 
-A brief, compelling summary of your skills, experience, and career goals. Tailor this to the job you are applying for. Mention your key areas of expertise and what you aspire to achieve in your next role. Keep it concise and impactful, ideally 2-4 sentences.
+Full-stack software engineer with 2+ years of experience building web applications for e-commerce, hospitality, real estate, and energy clients. Responsible for the full delivery cycle, from gathering requirements directly from clients to testing and deploying applications to production.
 
-## Projects
+## Professional Experience
 
-[**Project Name,** _Brief Description_](https://your-project-link.com)
-~ MM/YYYY – MM/YYYY
+**Software Engineer,** _Mokhtalef for Integrated Solutions_
+~ Jun 2026 – Present
 
-- Describe your role and contributions using an action verb. For example, "Developed a full-stack web application using..."
-- Mention the technologies, frameworks, and tools you used (e.g., React, Node.js, Python, Docker).
-- Quantify your achievements where possible. For instance, "Improved performance by 30%" or "Handled X number of user requests."
+- Meet directly with clients to understand how they run their businesses and translate those workflows into requirements for **e-commerce and hotel management systems**.
+- Build features independently across the stack, from **Next.js** interfaces to **NestJS** services and **PostgreSQL** data storage.
+- Define shared API contracts that specify the data the frontend sends to each endpoint and the response it expects.
+- Test features against client requirements across the interface and API, then deploy releases to production servers.
 
-[**Another Project,** _A different type of project_](https://another-project-link.com)
-~ MM/YYYY – MM/YYYY
+**Frontend Development Intern,** _Advanced Control Systems (ACS), Remote_
+~ Jul 2026
 
-- Explain the problem this project solved or the goal it achieved.
-- Detail a specific technical challenge you overcame and how you did it.
-- Mention if it was a team project or an individual effort and describe your specific responsibilities.
+- Built responsive monitoring dashboards using HTML, CSS, and JavaScript.
+- Connected dashboards to **EcoStruxure Building Operation (EBO)** so operators could view building system data in a web browser.
 
-## Skills
+**Freelance Full-Stack Developer,** _Self-employed, Remote_
+~ Jul 2024 – Jun 2026
 
-**Technical Skills** - **Programming & Frameworks:** Language A, Language B, Framework X, Framework Y. | **Field-Specific Area:** Skill A, Skill B, Tool C. | **Cloud & DevOps:** Cloud Provider, Containerization Tool, CI/CD Platform. | **Tools & Technologies:** Version Control, Database A, Database B, IDEs, Design Software. | **Other Technical Skills:** Skill X, Skill Y.
+- Built and deployed client applications using React, Next.js, and Node.js. Designed data models in PostgreSQL and MongoDB to support application workflows.
+- **Enza** — Developed the official website for a real estate company in Sahl Hasheesh. Optimized server-side rendering and database queries to reduce page load times.
+- **Eco Solutions** — Built an interactive solar energy calculator for the company’s website so prospective customers could explore solar options before making an inquiry.
 
-**Soft Skills** - Communication, Teamwork, Problem-Solving, Adaptability, Creativity, Time Management, Detail-Oriented.
+## Technical Skills
 
-## Technical Experience
+- **Languages:** TypeScript, JavaScript (ES6+), SQL, Python, Java, PHP
+- **Frontend:** React, Next.js (App Router), Angular, Tailwind CSS, Redux, HTML, CSS
+- **Backend:** Node.js, NestJS, Express, Spring Boot, REST APIs, JWT, role-based access control
+- **Databases & ORMs:** PostgreSQL, MongoDB, Prisma, JPA, Hibernate
+- **Tools & Integrations:** Git, GitHub, Postman, Vercel, Stripe
 
-[**Your Job Title,** _Company Name_](https://link-to-company-or-proof-of-work)
-~ MM/YYYY – MM/YYYY | _City, Country_
+## <span class="cv-projects">Selected Projects</span>
 
-- Use action verbs to describe your key responsibilities and accomplishments in this role.
-- Highlight achievements with metrics. For example, "Automated a process that saved the team 10 hours per week."
-- Mention any specific tools, software, or technologies you used on a regular basis.
+**Telemedicine System,** _React, Node.js, Python, TensorFlow_
+~ Dec 2023 – Jul 2024
 
-[**Another Job Title,** _Previous Company_](https://link-to-previous-company.com)
-~ MM/YYYY – MM/YYYY | _City, Country (or Remote)_
+- Co-developed an **ITIDA-funded** graduation project combining web and mobile applications with medical image analysis. More than 200 users tested the platform.
+- Integrated a semantic segmentation model that identifies the aorta in medical scans. The project received an **A+**.
 
-- Describe a major project you contributed to and what the outcome was.
-- Explain how you collaborated with other teams or departments.
-- Mention any leadership, training, or mentoring responsibilities you held.
+**CaseCobra,** _Next.js, TypeScript, Neon PostgreSQL, Stripe_
+~ Jul 2024
+
+- Built a drag-and-drop editor that lets customers position artwork on a phone case before placing an order.
+- Integrated Stripe checkout so customers could pay for the case they customized.
+
+**Library Management System,** _Java, Spring Boot, PostgreSQL_
+~ Aug 2024
+
+- Developed a REST API for managing books, library members, and loans.
+- Modeled the relationships between books, borrowers, and loan records using JPA and Hibernate to track availability and preserve borrowing history.
+
+**Social Media REST API,** _Node.js, Express, MongoDB_
+~ Aug 2024
+
+- Implemented password hashing with bcrypt and token-based authentication with JWT.
+- Applied role-based access control to restrict API operations according to user permissions.
 
 ## Education
 
-**University Name,**
-~ MM/YYYY – MM/YYYY | _City, Country_
+**Bachelor of Science in Computer Science,** _AASTMT_
+~ Oct 2020 – Jun 2024
 
-_Degree Name | GPA: X.X | Graduation Project Grade: Grade (or Honors/Distinctions)_`;
+Arab Academy for Science, Technology and Maritime Transport, Aswan, Egypt
+
+**GPA 3.42/4.00** | Academic excellence certificates for five consecutive semesters
+
+## Leadership & Volunteering
+
+**Vice Leader & Instructor,** _ICPC Aswan Community_
+~ Oct 2022 – Aug 2023
+
+- Designed a C++ problem-solving curriculum for 50+ new members, led training sessions, and organized programming contests.
+
+**Head of Web,** _Google Developer Student Clubs, AAST Aswan_
+~ Mar 2023 – May 2023
+
+- Led a five-member web development team that built the chapter’s official website.
+
+**Chairperson,** _Model Conference of the States Parties_
+~ Sep 2022 – Jul 2023
+
+- Chaired a simulation of the UN Convention against Corruption and coordinated logistics for 100+ participants with USAID and local government partners.
+
+## Languages
+
+Arabic (native) | English (fluent)`;
 
 // ─── Shared CSS (layout rules identical across all themes) ─────────────────
 const SHARED_CSS = `

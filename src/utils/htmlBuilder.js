@@ -42,10 +42,10 @@ export function generateAdditionalStyles(opts, isExport = false) {
 
   if (isExport) {
     styles += `
-      /* Export-specific overrides to match preview exactly but allow flexibility */
+      /* Use @page margins so every printed page gets proper margins */
       @page {
         size: A4;
-        margin: 0;
+        margin: ${opts.marginTop} ${opts.marginRight} ${opts.marginBottom} ${opts.marginLeft};
       }
 
       * {
@@ -59,6 +59,25 @@ export function generateAdditionalStyles(opts, isExport = false) {
         padding: 0;
         -webkit-print-color-adjust: exact;
         print-color-adjust: exact;
+      }
+
+      /* Page-break rules for clean multi-page output */
+      #resume-preview h2,
+      #resume-preview h3 {
+        page-break-after: avoid;
+        break-after: avoid;
+      }
+
+      #resume-preview .project-header {
+        page-break-inside: avoid;
+        break-inside: avoid;
+        page-break-after: avoid;
+        break-after: avoid;
+      }
+
+      #resume-preview li {
+        page-break-inside: avoid;
+        break-inside: avoid;
       }
     `;
   }
@@ -109,9 +128,7 @@ export function buildHTML(fm, contentHTML, opts) {
   <body>
     <div class="resume-render" id="resume-preview">
       <div data-scope="vue-smart-pages" data-part="page">
-        <div style="padding: ${opts.marginTop} ${opts.marginRight} ${opts.marginBottom} ${opts.marginLeft};">
           ${headerHTML} ${contentHTML}
-        </div>
       </div>
     </div>
     ${separatorFixScript}
